@@ -1,0 +1,24 @@
+18755372856|1 Academy shirt
+18755437092|1 Academy pants
+3112096763|2 Field Agent shirt
+18755461973|2 Field Agent pants
+7964553341|3 Raid shirt
+7964555915|3 Raid pants
+8081823189|4 Plainclothes shirt
+8086586371|4 Plainclothes pants
+18755567332|5 Supervisor shirt
+18755461973|5 Supervisor pants
+97090632603852|6 Command shirt
+113317790678017|6 Command pants
+140616584165276|7 Executive shirt
+127917651369150|7 Executive pants
+5620132831|8 SWAT shirt
+5620134898|8 SWAT pants
+5609279022|9 HRT shirt
+5609280839|9 HRT pants
+3576130617|10 ERT shirt
+3576132878|10 ERT pants
+131467117228266|11 JTTF shirt
+103327614587835|11 JTTF pants
+18755384928|12 Negotiator shirt
+12866488520|12 Negotiator pants
